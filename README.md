@@ -1,71 +1,37 @@
-<h1 align="center">Hola, soy Camilo Castañeda <img align="center" height="70px" width="70px" src="https://i.ibb.co/QvcZz3qY/gk-1.gif"></h1>
+# Camilo Castañeda Yepes
 
-<h3 align="justify"><strong>Ingeniero de Sistemas y Telecomunicaciones </strong> egresado de la Universidad Católica de Pereira.</h3>
+**Systems & Telecommunications Engineer** · Software, Full Stack & Data/Cloud Engineering  
+App Lead Developer at [Prosavis](https://www.prosavis.com) · Pereira, Colombia (Open to Remote & Hybrid)
 
-<h3 align="justify">:book: <b>Residente en linea de investigación:</b> Formé parte de un proyecto de investigación sobre mantenimiento predictivo con Machine Learning aplicado a la industria.</h3>
-<h3 align="justify">:computer: <b>Programación Competitiva:</b> Formé parte del semillero de programación competitiva <strong>Coders</strong>, participando en 2  maratones nacionales de programación.
-</h3>
-<h3 align="left">Contacta conmigo:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/camilo-castaneda-yepes" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/camilo-castaneda-yepes" height="30" width="40" /></a>
-<br>
-<br>
+[![Portfolio](https://img.shields.io/badge/Portfolio-camcy.github.io-1B365D?style=flat-square&logo=astro&logoColor=white)](https://camcy.github.io)
+[![Portfolio ES](https://img.shields.io/badge/Portafolio-ES-2563EB?style=flat-square)](https://camcy.github.io/es/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-camilo--castaneda--yepes-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/camilo-castaneda-yepes)
+[![Email](https://img.shields.io/badge/Email-camilocastanedayepes%40gmail.com-334155?style=flat-square&logo=gmail&logoColor=white)](mailto:camilocastanedayepes@gmail.com)
 
-<div align="Center">
-<h1>Skills</h1>
-</div>
+---
 
-<div align="Center">
+### Focus
+- **Production Full-Stack & Mobile:** Leading end-to-end Flutter (`Clean Architecture`, `BLoC`), React + TypeScript dashboards, and Firebase/GCP serverless backends (`Cloud Functions v2`, `Node.js`, `Firestore`, `Gemini AI`) for **Prosavis** (**1,500+ users** across Colombia).
+- **Cloud, Data & ETL:** Remote enterprise experience implementing multi-source **Microsoft SQL Server** ETL pipelines, administering **AWS** and Windows/Linux servers, and supporting **ISO 27001** compliance (**Total Report / JW Project House**).
+- **Applied AI & Research:** Co-developed **PdM-Manager** (UCP & UAO ML predictive maintenance research), local speech pipelines (`faster-whisper` / `FFmpeg`), and dual-LLM orchestration (`Groq` + `Gemini 2.0 Flash`).
+- **Algorithmic Foundation:** Two-time Academic Tutor in Programming Methodology and 2× National Competitive Programming Marathon competitor (**XXXVII & XXXVIII ACIS/REDIS**, *Coders* team).
 
-| Programming | Others |
-| ------------- | ------------- |
-| <img src="https://skillicons.dev/icons?i=cpp,py,java,mysql,git,js,angular,html,css,aws,php"/> | <img src="https://skillicons.dev/icons?i=neovim,flask,github,vscode,ps"/> |
+### Curated Work
+| Project | Stack | Highlights |
+| :--- | :--- | :--- |
+| **[Prosavis](https://www.prosavis.com)** *(Production)* | Flutter, React 18, TypeScript, Firebase/GCP, Gemini AI | Marketplace scaled to **1,500+ users** (900+ providers, 600+ clients) across Android, iOS & Web. |
+| **[MIB](https://camcy.github.io/#mib)** *(Interactive Demo)* | Flutter, SQLite v4, Groq + Gemini 2.0 Flash, Google Drive API | Local-first personal finance app with biometric auth and Spanish voice-to-transaction parsing. |
+| **[Groq-Dictation](https://camcy.github.io/#projects)** | Electron 42, React 19, TypeScript, Whisper, Groq, llmlingua-2 | Always-on-top desktop voice dictation utility packaged for Windows (`.exe`) and Linux (`AppImage`, `.pacman`). |
+| **[PdM-Manager](https://camcy.github.io/#projects)** | Python, Machine Learning, SQL, Synthetic Data | Inter-institutional industrial predictive maintenance research platform (UCP & UAO). |
+| **[ASR GUI](https://github.com/camCy/asr_gui_project)** *(Public)* | Python, Streamlit, `faster-whisper`, CTranslate2, FFmpeg | Local offline Spanish audio/video transcription pipeline exporting `.txt` + `.json` latency/RTF metrics. |
 
-</div>
-<br>
-<br>
+### Core Stack
+- **Languages:** TypeScript, JavaScript, Python, Dart, SQL, Java, C++, Bash
+- **Frontend & Mobile:** React, Next.js, Astro, Angular, Flutter, Electron, Tailwind CSS, Material-UI
+- **Backend & Cloud:** Node.js, Express, FastAPI, Firebase (`Cloud Functions v2`, `Firestore`, `Remote Config`), Google Cloud (GCP), AWS
+- **Data & AI/ML:** ETL Pipelines, Microsoft SQL Server, MySQL, SQLite, Supabase, Power BI, Machine Learning, NLP, Gemini / Groq / Whisper / Ollama
+- **DevOps & Standards:** Linux / Windows Server, Git / GitHub Actions, Jest, Vitest, Clean Architecture, Scrum, ISO 27001
 
+---
 
-
-<div align="Center">
-<h1>Operating Systems</h1>
-
-<img align="Center" src="https://skillicons.dev/icons?i=windows,debian,linux,arch"/>
-
-</div>
-<br>
-<br>
-<div align="Center">
-
-| Snake Eating Contributions in the last year |
-| ------------------------------------------ |
-| [![snakkeee](https://github.com/user-attachments/assets/767354e9-fe1e-4009-b421-2f49388bfda5)](https://github.com/camCy) | 
-
-</div>  
-
-<div align="Center">
-
-<details> 
-  <summary>💻 GitHub Profile Stats</summary>
-  <div>
-    <h2 align="center"> Github stats </h2>
-      <br/>
-<div align="Center">
-
-| camCy's Stats | Ultimate Streak |
-| ------------- | ------------- |
-| ![camCy Stats](https://github-readme-stats.vercel.app/api?username=camCy&theme=onedark&show_icons=true&hide_border=true&count_private=true)  | ![camCy's Streak](https://github-readme-streak-stats.herokuapp.com/?user=camCy&theme=onedark&hide_border=true) 
-
-| Most Lang |
-| ----------|
-| ![camCy Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=camCy&theme=onedark&show_icons=true&hide_border=true&layout=compact) |
-
-</div>
-</details>
-
-</div>
-</details>
-
-<div align="center">
-<img align="center" height="70px" width="70px" src="https://c.tenor.com/cXlrPENTVkEAAAAi/chika-dance.gif">
-</div>
+> Machine-readable technical dossier for AI agents: [`camcy.github.io/llms.txt`](https://camcy.github.io/llms.txt)
